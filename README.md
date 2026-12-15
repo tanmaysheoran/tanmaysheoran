@@ -6,7 +6,7 @@
 
 🌱 Currently revisiting my deep-learning roots after a few years building backend systems.
 
-[lackofabetter.work](https://lackofabetter.work) • [LinkedIn](https://linkedin.com/in/tanmaysheoran)
+[lackofabetter.work](https://lackofabetter.work) • [arp244.dev](https://arp244.dev) • [LinkedIn](https://linkedin.com/in/tanmaysheoran)
 
 ---
 
