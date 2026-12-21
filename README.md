@@ -1,28 +1,25 @@
+<img src="assets/yo-luffy.gif" width="130" alt="Luffy waving Yo!" />
+
 # Hey, I'm Tanmay 👋
 
-✨ Backend Engineer focused on AI, automation, and reliable systems.
+I'm a backend and systems engineer building open-source tools for everything from terminal email to aerodynamics, plus the occasional strange idea that may or may not work.
 
-🚀 Building with LLMs, shipping open source, and occasionally turning strange ideas into software.
+I studied aerospace engineering. Five years into backend development, I'm writing Rust to `diff` a rear wing. That makes me very happy.
 
-🌱 Currently revisiting my deep-learning roots after a few years building backend systems.
+## Open source
 
-[lackofabetter.work](https://lackofabetter.work) • [arp244.dev](https://arp244.dev) • [LinkedIn](https://linkedin.com/in/tanmaysheoran)
+- **[TalosCI](https://github.com/tanmaysheoran/talosci)** is version control and simulation CI for CAD models and CFD meshes. Compare geometry across branches and restore any revision byte for byte.
+- **[monospace.email](https://github.com/tanmaysheoran/monospace.email)** brings your inbox into the terminal, inline images and all. Its built-in MCP server lets AI agents triage and draft mail while you keep the send button.
+- **[Vouch](https://github.com/tanmaysheoran/vouch)** extracts figures from financial statements, checks the math deterministically, and traces every number back to the page it came from.
+- **[ai.pdf](https://github.com/tanmaysheoran/ai.pdf)** embeds machine-readable structure inside a valid PDF, so AI tools can read it without OCR and humans can still open it in any reader.
+- **[fastapi-audit](https://github.com/tanmaysheoran/fastapi-audit)** records who changed what in a FastAPI app, down to the database fields.
+
+## Experiments
+
+Outside tooling, I've been poking at **[Temper](https://github.com/tanmaysheoran/temper)** — an experiment in spiking, bio-plastic neural networks, testing whether small self-assembling circuits can learn what a button does from a single press and figure out an unlabelled world. The write-ups (failures included) live on [lackofabetter.work](https://lackofabetter.work/experiments/temper/).
 
 ---
 
-### 🚀 Building
+Still building things I probably don't need and collecting Gundam figures.
 
-* **ai.pdf** → AI-native PDFs that remain valid PDFs while embedding machine-readable structure.
-* **fastapi-audit** → Audit logging middleware for FastAPI with ORM diffs, JWT actor tracking, and tenant-aware context.
-
-### 🧠 Journey
-
-`Aerospace → AI → Backend Engineering → AI ( maybe )`
-
-### 🛠️ Tech
-
-`Python` • `C#` • `FastAPI` • `.NET` • `Claude` • `Embeddings` • `SQL Server` • `CosmosDB` • `MongoDB` • `Azure` • `AWS` • `Docker`
-
-### 🌌 Side Quest
-Building things I probably don't need, exploring ideas that may or may not work, and collecting Gundam figures.
-
+[arp244.dev](https://arp244.dev/) · [lackofabetter.work](https://lackofabetter.work/) · [Technical papers](https://lackofabetter.work/technical-papers/) · [LinkedIn](https://linkedin.com/in/tanmaysheoran)
