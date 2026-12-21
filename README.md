@@ -1,4 +1,4 @@
-# <img src="assets/yo-luffy.gif" width="130" align="middle" alt="Luffy waving Yo!" /> Hey, I'm Tanmay 👋
+# <img src="assets/yo-luffy.gif" width="130" align="middle" alt="Luffy waving Yo!" />&nbsp;&nbsp;&nbsp;Hey, I'm Tanmay 👋
 
 I'm a backend and systems engineer building open-source tools for everything from terminal email to aerodynamics, plus the occasional strange idea that may or may not work.
 
