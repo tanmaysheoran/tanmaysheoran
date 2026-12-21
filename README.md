@@ -1,6 +1,9 @@
-<img src="assets/yo-luffy.gif" width="130" alt="Luffy waving Yo!" />
-
-# Hey, I'm Tanmay 👋
+<table>
+  <tr>
+    <td><img src="assets/yo-luffy.gif" width="130" alt="Luffy waving Yo!" /></td>
+    <td><h1>Hey, I'm Tanmay 👋</h1></td>
+  </tr>
+</table>
 
 I'm a backend and systems engineer building open-source tools for everything from terminal email to aerodynamics, plus the occasional strange idea that may or may not work.
 
